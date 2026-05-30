@@ -10,7 +10,7 @@ export const projects = [
     title: "Pearl White Dental",
     description:
       "Professional dental clinic website with clean layout, service highlights, and patient-focused UX.",
-    image: "public/assets/pearl-white-dental.png",
+    image: "/assets/pearl-white-dental.png",
     tags: ["HTML", "CSS", "Responsive"],
     githubUrl: "https://akbarspace.github.io/My-Portfolio/Dental/",
     isPopular: true,
@@ -20,7 +20,7 @@ export const projects = [
     title: "Bookskyjs",
     description:
       "Book management logic — organize, track, and handle library-style workflows in the browser.",
-    image: "public/assets/bookskyjs.png",
+    image: "/assets/bookskyjs.png",
     tags: ["JavaScript", "Logic", "DOM"],
     githubUrl: "https://akbarspace.github.io/My-Portfolio/Bookskyjs/",
   },
@@ -38,7 +38,7 @@ export const projects = [
     title: "Digital Clock",
     description:
       "Real-time JavaScript clock with live updates, crisp typography, and a minimal dark aesthetic.",
-    image: "public/assets/digital-clock.png",
+    image: "/assets/digital-clock.png",
     tags: ["JavaScript", "Real-time"],
     githubUrl: "https://akbarspace.github.io/My-Portfolio/Digital-Clock/",
   },
@@ -47,7 +47,7 @@ export const projects = [
     title: "Calculator",
     description:
       "Functional calculator app with reliable input handling and clear, usable button layout.",
-    image: "public/assets/calculator.png",
+    image: "/assets/calculator.png",
     tags: ["JavaScript", "Logic"],
     githubUrl: "https://akbarspace.github.io/My-Portfolio/Calculator/",
   },
@@ -56,7 +56,7 @@ export const projects = [
     title: "LUXE-PORTFOLIO",
     description:
       "Premium design showcase — refined spacing, typography, and high-end visual presentation.",
-    image: "public/assets/luxe-portfolio.png",
+    image: "/assets/luxe-portfolio.png",
     tags: ["Design", "CSS", "Portfolio"],
     githubUrl: "https://akbarspace.github.io/My-Portfolio/LUXE-PORTFOLIO/index.html",
     isPopular: true,
